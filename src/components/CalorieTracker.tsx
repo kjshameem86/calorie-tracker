@@ -1,6 +1,6 @@
 
 import React, { useState, useMemo } from 'react';
-import type { FoodItem, LogEntry, DailySummary } from '../types';
+import type { LogEntry, DailySummary } from '../types';
 import { MealType} from '../types';
 import { INITIAL_FOOD_DATABASE } from '../constants';
 

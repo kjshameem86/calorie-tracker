@@ -1,14 +1,16 @@
 
 // Added missing React and hook imports to resolve errors on lines 8, 9, 10, 11, 13, 26, 28, 33, 47, and 78
-import React, { useState, useEffect, useRef, useMemo } from 'react';
-import { onAuthStateChanged, User } from 'firebase/auth';
-import { doc, onSnapshot, setDoc, collection, getDoc } from 'firebase/firestore';
+import React, { useState, useEffect, useMemo } from 'react';
+import { onAuthStateChanged } from 'firebase/auth';
+import type { User } from 'firebase/auth'; // Type-only import
+import { doc, onSnapshot, setDoc, collection } from 'firebase/firestore'; // Removed getDoc
 import { auth, db, signInWithGoogle, logOut } from './firebase';
-import { DailySummary } from './types';
+import type { DailySummary } from './types'; // Type-only import
 import BMICalculator from './components/BMICalculator';
 import CalorieTracker from './components/CalorieTracker';
 import StatsDashboard from './components/StatsDashboard';
-import { INITIAL_FOOD_DATABASE } from './constants';
+
+
 
 const App: React.FC = () => {
   const [user, setUser] = useState<User | null>(null);
@@ -17,7 +19,6 @@ const App: React.FC = () => {
   const [isSaved, setIsSaved] = useState(true);
   const [lastSync, setLastSync] = useState<string>(new Date().toLocaleTimeString());
   
-  const didMountRef = useRef(false);
 
   // Helper to get local YYYY-MM-DD date string
   const getTodayDateString = () => {

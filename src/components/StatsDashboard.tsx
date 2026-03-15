@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import type { DailySummary, FoodItem } from '../types';
+import type { DailySummary,} from '../types';
 import { INITIAL_FOOD_DATABASE } from '../constants';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
 
