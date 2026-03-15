@@ -1,0 +1,9 @@
+{
+  "apiKey": "dummy-key",
+  "authDomain": "dummy-domain",
+  "projectId": "dummy-project",
+  "storageBucket": "dummy-bucket",
+  "messagingSenderId": "dummy-sender",
+  "appId": "dummy-app-id",
+  "firestoreDatabaseId": "(default)"
+}
